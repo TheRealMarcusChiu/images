@@ -17,11 +17,14 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
-  { type: "image", date: "2026-11-28T19:28:38.048-05:00", file: "2026-11-28T19:28:38.048-05:00.png" },
+  { type: "image", date: "2026-11-28T19:28:38.048-05:00", file: "2026-11-28T19:28:38.048-05:00.png",
+    tags: ["social media post","tweet","family dinner","happy place","warm family","silent observer","memories","positive emotion","digital content","text-based"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
-  { type: "image", date: "2026-11-28T19:28:38.026-05:00", file: "2026-11-28T19:28:38.026-05:00.png" },
+  { type: "image", date: "2026-11-28T19:28:38.026-05:00", file: "2026-11-28T19:28:38.026-05:00.png",
+    tags: ["grief quote","man singing","plaid shirt","microphone","church background","emotional text","music performance","outdoor stage","long hair","beard"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
-  { type: "image", date: "2026-11-28T19:28:37.931-05:00", file: "2026-11-28T19:28:37.931-05:00.webp" },
+  { type: "image", date: "2026-11-28T19:28:37.931-05:00", file: "2026-11-28T19:28:37.931-05:00.webp",
+    tags: ["functional depression","mental health","hidden struggle","work and family","emotional exhaustion"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
   { type: "youtube", date: "2026-11-18T20:14:59.158-05:00", id: "jUl2QAayoP0" },
 
