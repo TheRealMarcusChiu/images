@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-11-28T19:28:38.048-05:00", file: "2026-11-28T19:28:38.048-05:00.png" },
+
+  { type: "image", date: "2026-11-28T19:28:38.026-05:00", file: "2026-11-28T19:28:38.026-05:00.png" },
+
+  { type: "image", date: "2026-11-28T19:28:37.931-05:00", file: "2026-11-28T19:28:37.931-05:00.webp" },
+
   { type: "youtube", date: "2026-11-18T20:14:59.158-05:00", id: "jUl2QAayoP0" },
 
   { type: "youtube", date: "2026-11-18T19:21:29.387-05:00", id: "QbNfD5ekP2w" },
