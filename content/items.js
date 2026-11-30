@@ -17,6 +17,26 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "youtube", date: "2026-11-30T13:03:10.701-05:00", id: "_ewfGjMYSLM" },
+
+  { type: "image", date: "2026-11-28T19:34:46.201-05:00", file: "2026-11-28T19:34:46.201-05:00.jpeg",
+    tags: ["Reddit app interface","Marriage discussion","Healthcare challenges","Caregiving responsibilities","Patient support","Medical equipment","Spouse care","Reddit comments","Top commenter","Health crisis"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-11-28T19:34:46.149-05:00", file: "2026-11-28T19:34:46.149-05:00.jpeg",
+    tags: ["anime character","wisdom","fire","meme","text overlay","saying","chasing","stupid","polite","old man"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-11-28T19:34:46.126-05:00", file: "2026-11-28T19:34:46.126-05:00.jpeg",
+    tags: ["dog resting","sunlit room","brick walls","large windows","indoor plants","bookshelf","TV screen","patterned rug","city view","dog bed"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-11-28T19:34:46.075-05:00", file: "2026-11-28T19:34:46.075-05:00.jpeg",
+    tags: ["couple photo","men apologizing","argument resolution","text overlay","social media post","jeff m","sleeping on couch","percentage statistic","leather jacket","green puffer jacket"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-11-28T19:34:46.046-05:00", file: "2026-11-28T19:34:46.046-05:00.jpeg",
+    tags: ["money stacks","gold bars","US dollars","gold","comparison","weight","currency","financial choice","social media post","tweet"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-11-28T19:34:46.009-05:00", file: "2026-11-28T19:34:46.009-05:00.jpeg",
+    tags: ["social media tweet","competitive salary","salary vs bills","humorous tweet","Twitter conversation","workplace humor","financial struggle","salary negotiation","bill payment","salary joke"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
   { type: "image", date: "2026-11-28T19:28:38.048-05:00", file: "2026-11-28T19:28:38.048-05:00.png",
     tags: ["social media post","tweet","family dinner","happy place","warm family","silent observer","memories","positive emotion","digital content","text-based"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
