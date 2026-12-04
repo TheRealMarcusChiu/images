@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-03T19:20:00.966-05:00",
+    quote: "Never underestimate a man who overestimates himself" },
+
   { type: "youtube", date: "2026-11-30T13:03:10.701-05:00", id: "_ewfGjMYSLM" },
 
   { type: "image", date: "2026-11-28T19:34:46.201-05:00", file: "2026-11-28T19:34:46.201-05:00.jpeg",
