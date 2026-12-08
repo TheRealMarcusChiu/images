@@ -17,6 +17,20 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-12-07T23:11:03.307-05:00", file: "2026-12-07T23:11:03.307-05:00.png",
+    tags: ["trinity theology","perichoresis","community group","playground friendship","shared meal","empty nesters","Greek word","Christian spirituality","relational experience","delighting in trinity"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "quote", date: "2026-12-07T21:53:09.978-05:00",
+    quote: "it's not please the lord, please the church, and please the world. it's please the LORD, bless the church, and reach the world." },
+
+  { type: "quote", date: "2026-12-07T21:49:21.125-05:00",
+    quote: "church is ultimately for the church" },
+
+  { type: "quote", date: "2026-12-07T21:46:51.719-05:00",
+    quote: "divorce the validation of God form the validation of the people" },
+
+  { type: "youtube", date: "2026-12-07T21:36:31.684-05:00", id: "Tn_U8untI7o" },
+
   { type: "youtube", date: "2026-12-07T21:09:17.760-05:00", id: "uiUwEzvZhPg",
     desc: "marriage or jesus" },
 
