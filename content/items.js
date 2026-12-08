@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "youtube", date: "2026-12-07T21:09:17.760-05:00", id: "uiUwEzvZhPg",
+    desc: "marriage or jesus" },
+
+  { type: "quote", date: "2026-12-07T18:48:45.307-05:00",
+    quote: "it's God's gift not mine that identifies me" },
+
   { type: "quote", date: "2026-12-06T01:37:41.780-05:00",
     quote: "you've already achieved the goals that you said would make you happy" },
 
