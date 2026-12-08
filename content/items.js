@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-07T23:59:45.861-05:00",
+    quote: "In seasons of plenty, my God is an awesome God.\r\nIn seasons of drought, my God is an awesome God." },
+
   { type: "image", date: "2026-12-07T23:11:03.307-05:00", file: "2026-12-07T23:11:03.307-05:00.png",
     tags: ["trinity theology","perichoresis","community group","playground friendship","shared meal","empty nesters","Greek word","Christian spirituality","relational experience","delighting in trinity"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
