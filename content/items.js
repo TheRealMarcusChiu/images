@@ -17,6 +17,15 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-12-08T00:35:34.629-05:00", file: "2026-12-08T00:35:34.629-05:00.png",
+    tags: ["bible verse","jeremiah 2:13","world english bible","religious text","scripture quote","water metaphor","living waters","broken cisterns"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-12-08T00:33:28.109-05:00", file: "2026-12-08T00:33:28.109-05:00.jpeg",
+    tags: ["acoustic guitar","office desk","computer equipment","guitar headstock","Mitchell guitar","speakers","documents","mouse","electronics","cardboard box"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-12-08T00:26:03.402-05:00", file: "2026-12-08T00:26:03.402-05:00.png",
+    tags: ["text message","scripture reference","Christian counseling","Jeremiah 2:13","Philippians 4:6-7","broken cisterns","living water","anxiety","fear","Beverly"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
   { type: "quote", date: "2026-12-07T23:59:45.861-05:00",
     quote: "In seasons of plenty, my God is an awesome God.\r\nIn seasons of drought, my God is an awesome God." },
 
