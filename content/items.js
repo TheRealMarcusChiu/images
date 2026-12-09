@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-09T04:25:59.470-05:00",
+    quote: "My soul will be satisfied as with fat and rich food, and my mouth will praise you with joyful lips", author: "Psalm 63:5" },
+
   { type: "quote", date: "2026-12-09T03:52:07.692-05:00",
     quote: "But God, who comforts the downcast, comforted us by the coming of Titus, and not only by his coming but also by the comfort you had given him. He told us about your longing for me, your deep sorrow, your ardent concern for me, so that my joy was greater than ever.", author: "2 Corinthians 7:6–7", desc: "Notice how comfort travels. The Corinthians encouraged Titus, Titus brought that encouragement to Paul, and Paul calls the whole thing God comforting him." },
 
@@ -33,7 +36,7 @@ window.GALLERY_ITEMS = [
     tags: ["acoustic guitar","office desk","computer equipment","guitar headstock","Mitchell guitar","speakers","documents","mouse","electronics","cardboard box"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
   { type: "image", date: "2026-12-08T00:26:03.402-05:00", file: "2026-12-08T00:26:03.402-05:00.png",
-    tags: ["text message","scripture reference","Christian counseling","Jeremiah 2:13","Philippians 4:6-7","broken cisterns","living water","anxiety","fear","Beverly"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+    desc: "sin has two inseparable parts: rejecting the true God and seeking life from substitutes", tags: ["text message","scripture reference","Christian counseling","Jeremiah 2:13","Philippians 4:6-7","broken cisterns","living water","anxiety","fear","Beverly"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
   { type: "quote", date: "2026-12-07T23:59:45.861-05:00",
     quote: "In seasons of plenty, my God is an awesome God.\r\nIn seasons of drought, my God is an awesome God." },
