@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-09T03:52:07.692-05:00",
+    quote: "But God, who comforts the downcast, comforted us by the coming of Titus, and not only by his coming but also by the comfort you had given him. He told us about your longing for me, your deep sorrow, your ardent concern for me, so that my joy was greater than ever.", author: "2 Corinthians 7:6–7", desc: "Notice how comfort travels. The Corinthians encouraged Titus, Titus brought that encouragement to Paul, and Paul calls the whole thing God comforting him." },
+
+  { type: "youtube", date: "2026-12-09T03:41:57.241-05:00", id: "fRw4PeMdk84",
+    desc: "facing death brings the mortification of idols" },
+
   { type: "youtube", date: "2026-12-09T02:10:58.435-05:00", id: "8nSGty3Asd4",
     desc: "this reminds me of offering a sacrifice of praise to God in Hebrews 13:15\r\nHer waiting months to say something to the person who changed her life. Her waiting months to giving gifts to the person who changed her life. We offer up both words of praise and gifts as reflected in Hebrews 13:15-16" },
 
