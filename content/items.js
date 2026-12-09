@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "youtube", date: "2026-12-09T02:10:58.435-05:00", id: "8nSGty3Asd4",
+    desc: "this reminds me of offering a sacrifice of praise to God in Hebrews 13:15\r\nHer waiting months to say something to the person who changed her life. Her waiting months to giving gifts to the person who changed her life. We offer up both words of praise and gifts as reflected in Hebrews 13:15-16" },
+
   { type: "image", date: "2026-12-08T00:35:34.629-05:00", file: "2026-12-08T00:35:34.629-05:00.png",
     tags: ["bible verse","jeremiah 2:13","world english bible","religious text","scripture quote","water metaphor","living waters","broken cisterns"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
