@@ -17,6 +17,11 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "youtube", date: "2026-12-11T13:46:16.320-05:00", id: "2mPws92SUGY",
+    desc: "For the LORD is our refuge" },
+
+  { type: "youtube", date: "2026-12-09T18:12:36.780-05:00", id: "u50UPAXx_dY" },
+
   { type: "quote", date: "2026-12-09T04:25:59.470-05:00",
     quote: "My soul will be satisfied as with fat and rich food, and my mouth will praise you with joyful lips", author: "Psalm 63:5" },
 
