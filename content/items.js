@@ -17,6 +17,11 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-12-14T08:41:59.907-05:00", file: "2026-12-14T08:41:59.907-05:00.jpeg" },
+
+  { type: "quote", date: "2026-12-14T02:38:49.361-05:00",
+    quote: "Satisfy us in the morning with your steadfast love,\r\nthat we may rejoice and be glad all our days.", author: "Psalm 90:14" },
+
   { type: "youtube", date: "2026-12-13T22:46:09.561-05:00", id: "e1m0O6Te2Kw",
     desc: "i pout, sulk, and sink" },
 
