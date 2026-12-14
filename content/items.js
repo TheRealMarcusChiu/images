@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "youtube", date: "2026-12-13T22:46:09.561-05:00", id: "e1m0O6Te2Kw",
+    desc: "i pout, sulk, and sink" },
+
+  { type: "quote", date: "2026-12-13T13:24:24.667-05:00",
+    quote: "being able to stand up for yourself or not means nothing when we eventually all bow down before the throne" },
+
   { type: "youtube", date: "2026-12-11T13:46:16.320-05:00", id: "2mPws92SUGY",
     desc: "For the LORD is our refuge" },
 
