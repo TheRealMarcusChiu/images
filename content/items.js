@@ -17,8 +17,11 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-16T03:19:20.417-05:00",
+    quote: "This how u know your brother loves , he took time out of his busy day just to annoy u" },
+
   { type: "image", date: "2026-12-15T23:57:26.400-05:00", file: "2026-12-15T23:57:26.400-05:00.png",
-    link: "https://www.thewarcry.org/articles/the-boy-who-shared-his-lunch-understanding-john-61-15/" },
+    link: "https://www.thewarcry.org/articles/the-boy-who-shared-his-lunch-understanding-john-61-15/", tags: ["religious sermon","church drought prayer","umbrella metaphor","faith preparation","God's power manifestation","prayer for rain","church attendance growth","healing prayer","Kingdom service","blessings missed"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
   { type: "quote", date: "2026-12-15T23:18:39.901-05:00",
     quote: "God, you are my God. I will earnestly seek you. My soul thirsts for You", author: "Psalms 63:1" },
