@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "youtube", date: "2026-12-16T16:55:51.544-05:00", id: "bithVcq1Yr4",
+    desc: "perhaps as i age - i do see the value of my virginity. how come in the past i feel so ashamed of it" },
+
   { type: "quote", date: "2026-12-16T03:19:20.417-05:00",
     quote: "This how u know your brother loves , he took time out of his busy day just to annoy u" },
 
