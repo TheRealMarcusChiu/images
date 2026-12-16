@@ -17,7 +17,11 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
-  { type: "image", date: "2026-12-14T08:41:59.907-05:00", file: "2026-12-14T08:41:59.907-05:00.jpeg" },
+  { type: "quote", date: "2026-12-15T23:13:40.673-05:00",
+    quote: "confession of faith is tested in the same way a scientific hypothesis is tested repeatedly", desc: "confession of faith is tested in the same way a scientific hypothesis is tested repeatedly" },
+
+  { type: "image", date: "2026-12-14T08:41:59.907-05:00", file: "2026-12-14T08:41:59.907-05:00.jpeg",
+    tags: ["green bread slices","green cookies","paper plate","baked goods","matcha flavor","chocolate chips","food platter","kitchen setting","tile floor","hand holding plate"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
   { type: "quote", date: "2026-12-14T02:38:49.361-05:00",
     quote: "Satisfy us in the morning with your steadfast love,\r\nthat we may rejoice and be glad all our days.", author: "Psalm 90:14" },
