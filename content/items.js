@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-12-15T23:57:26.400-05:00", file: "2026-12-15T23:57:26.400-05:00.png",
+    link: "https://www.thewarcry.org/articles/the-boy-who-shared-his-lunch-understanding-john-61-15/" },
+
+  { type: "quote", date: "2026-12-15T23:18:39.901-05:00",
+    quote: "God, you are my God. I will earnestly seek you. My soul thirsts for You", author: "Psalms 63:1" },
+
   { type: "quote", date: "2026-12-15T23:13:40.673-05:00",
     quote: "confession of faith is tested in the same way a scientific hypothesis is tested repeatedly", desc: "confession of faith is tested in the same way a scientific hypothesis is tested repeatedly" },
 
