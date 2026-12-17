@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-17T03:41:55.213-05:00",
+    quote: "Love can make obedience delightful, but love can also sustain obedience when it is costly." },
+
   { type: "quote", date: "2026-12-17T03:39:12.529-05:00",
     quote: "Love does not eliminate duty. It transforms duty into delight." },
 
