@@ -17,7 +17,11 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
-  { type: "image", date: "2026-12-17T16:12:29.746-05:00", file: "2026-12-17T16:12:29.746-05:00.png" },
+  { type: "image", date: "2026-12-17T16:15:28.218-05:00", file: "2026-12-17T16:15:28.218-05:00.png",
+    tags: ["bible verse","1 john 4:12","new international version","christian scripture","religious text","god","love","faith","biblical reference","scripture citation"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-12-17T16:12:29.746-05:00", file: "2026-12-17T16:12:29.746-05:00.png",
+    tags: ["bible verse","john 1:18","new international version","christian scripture","god and son relationship","biblical text","religious text","scripture reference","john 1","son of god"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
   { type: "quote", date: "2026-12-17T16:07:02.869-05:00",
     quote: "a transformative life is the best evidence of Jesus being real" },
