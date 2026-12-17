@@ -17,6 +17,11 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-12-17T16:12:29.746-05:00", file: "2026-12-17T16:12:29.746-05:00.png" },
+
+  { type: "quote", date: "2026-12-17T16:07:02.869-05:00",
+    quote: "a transformative life is the best evidence of Jesus being real" },
+
   { type: "quote", date: "2026-12-17T03:41:55.213-05:00",
     quote: "Love can make obedience delightful, but love can also sustain obedience when it is costly." },
 
