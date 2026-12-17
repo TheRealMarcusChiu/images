@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-17T03:39:12.529-05:00",
+    quote: "Love does not eliminate duty. It transforms duty into delight." },
+
+  { type: "quote", date: "2026-12-17T03:28:52.782-05:00",
+    quote: "Duty asks, “What must I do for you?” Love asks, “What would bring you joy?”" },
+
   { type: "quote", date: "2026-12-17T03:17:18.418-05:00",
     quote: "there is nothing worth living for - unless it's worth dying for" },
 
