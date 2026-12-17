@@ -17,6 +17,15 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-17T03:17:18.418-05:00",
+    quote: "there is nothing worth living for - unless it's worth dying for" },
+
+  { type: "image", date: "2026-12-17T02:45:20.064-05:00", file: "2026-12-17T02:45:20.064-05:00.png",
+    tags: ["church prayer meeting","drought","umbrella","prayer for rain","religious story"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "quote", date: "2026-12-17T02:32:29.587-05:00",
+    quote: "Jesus is warning His disciples against developing a sense of spiritual entitlement because of their sacrifices", desc: "In regards to end of Matthew 19 and beginning of Matthew 20" },
+
   { type: "youtube", date: "2026-12-16T16:55:51.544-05:00", id: "bithVcq1Yr4",
     desc: "perhaps as i age - i do see the value of my virginity. how come in the past i feel so ashamed of it" },
 
