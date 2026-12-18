@@ -17,6 +17,14 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-18T03:10:49.495-05:00",
+    quote: "value God's presence more than God's presents" },
+
+  { type: "youtube", date: "2026-12-18T02:56:08.378-05:00", id: "g6d9UOrbORI" },
+
+  { type: "image", date: "2026-12-17T23:20:26.634-05:00", file: "2026-12-17T23:20:26.634-05:00.png",
+    tags: ["bible verse","john 14:21","new international version","christian scripture","religious text","biblical quote","faith","gospel of john","love and obedience","scripture reference"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
   { type: "quote", date: "2026-12-17T22:55:38.954-05:00",
     quote: "AI can make you feel confident, but it cannot give you community" },
 
