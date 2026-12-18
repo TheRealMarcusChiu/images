@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-17T22:55:38.954-05:00",
+    quote: "AI can make you feel confident, but it cannot give you community" },
+
   { type: "image", date: "2026-12-17T16:15:28.218-05:00", file: "2026-12-17T16:15:28.218-05:00.png",
     tags: ["bible verse","1 john 4:12","new international version","christian scripture","religious text","god","love","faith","biblical reference","scripture citation"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
