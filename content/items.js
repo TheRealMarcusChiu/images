@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-19T02:28:13.815-05:00",
+    quote: "We are in that part of the movie where the scientists are warning us." },
+
   { type: "image", date: "2026-12-19T00:41:29.465-05:00", file: "2026-12-19T00:41:29.465-05:00.jpeg",
     tags: ["man","suit","tie","shirt","long hair","formal attire","business attire","blurred background","portrait","professional look"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
