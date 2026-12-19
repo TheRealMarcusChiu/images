@@ -17,6 +17,21 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-18T23:31:03.323-05:00",
+    quote: "Whatever you find to do with your hands, do it with all your might, for in Sheol, where you are going, there is no work or planning or knowledge or wisdom.", author: "Ecclesiastes 9:10", desc: "Death closes the opportunity for earthly labor, achievement, learning, and decisions. No one can recover neglected duties or redeem wasted days after departing this life. The certainty of death gives urgency to faithful obedience now, encouraging God’s people to number their days and live wisely before Him", link: "https://biblehub.com/ecclesiastes/9-10.htm" },
+
+  { type: "quote", date: "2026-12-18T23:03:17.875-05:00",
+    quote: "It's the only relationship your can't sabotage.  He will never leave you or forsake you" },
+
+  { type: "image", date: "2026-12-18T14:54:20.685-05:00", file: "2026-12-18T14:54:20.685-05:00.png",
+    tags: ["self-centered service","god-centered service","comparison chart","service motivation","religious service","motivational contrast","service mindset","spiritual service","service purpose","service attitude"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-12-18T14:05:14.609-05:00", file: "2026-12-18T14:05:14.609-05:00.png",
+    tags: ["religious lyrics","Christian hymn","Jesus worship","glory and grace","spiritual text","verse repetition","black background","white text","faithful message","devotional poetry"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "quote", date: "2026-12-18T13:42:46.002-05:00",
+    quote: "Bread sustains the body, but it cannot provide the life, wisdom, or communion with God for which humanity was created" },
+
   { type: "quote", date: "2026-12-18T03:10:49.495-05:00",
     quote: "value God's presence more than God's presents" },
 
