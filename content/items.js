@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-12-19T00:41:29.465-05:00", file: "2026-12-19T00:41:29.465-05:00.jpeg",
+    tags: ["man","suit","tie","shirt","long hair","formal attire","business attire","blurred background","portrait","professional look"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "quote", date: "2026-12-18T23:51:11.717-05:00",
+    quote: "Brace yourself like a man", author: "Job 38:3, Job 40:7" },
+
   { type: "quote", date: "2026-12-18T23:31:03.323-05:00",
     quote: "Whatever you find to do with your hands, do it with all your might, for in Sheol, where you are going, there is no work or planning or knowledge or wisdom.", author: "Ecclesiastes 9:10", desc: "Death closes the opportunity for earthly labor, achievement, learning, and decisions. No one can recover neglected duties or redeem wasted days after departing this life. The certainty of death gives urgency to faithful obedience now, encouraging God’s people to number their days and live wisely before Him", link: "https://biblehub.com/ecclesiastes/9-10.htm" },
 
