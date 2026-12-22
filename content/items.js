@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-21T22:29:13.025-05:00",
+    quote: "something that is politically correct is factually incorrect" },
+
+  { type: "image", date: "2026-12-21T18:51:56.016-05:00", file: "2026-12-21T18:51:56.016-05:00.png",
+    tags: ["bible verse","1 john","new international version","confession of sins","forgiveness","sin","faithful and just","purification","deceiving ourselves","truth not in us"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
   { type: "quote", date: "2026-12-19T02:28:13.815-05:00",
     quote: "We are in that part of the movie where the scientists are warning us." },
 
