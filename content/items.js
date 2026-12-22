@@ -17,6 +17,8 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "youtube", date: "2026-12-21T23:31:30.377-05:00", id: "YhuKsc2Wz38" },
+
   { type: "quote", date: "2026-12-21T22:29:13.025-05:00",
     quote: "something that is politically correct is factually incorrect" },
 
