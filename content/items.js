@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-23T18:25:49.949-05:00",
+    quote: "genuine faith grows after the prior surrender of the will, not the intensity of desire" },
+
   { type: "quote", date: "2026-12-23T01:33:10.141-05:00",
     quote: "only the suffering understands the suffering" },
 
