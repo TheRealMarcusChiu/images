@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-12-25T15:07:52.754-05:00", file: "2026-12-25T15:07:52.754-05:00.png",
+    link: "https://www.youtube.com/watch?v=QRynMvcOq4A" },
+
   { type: "quote", date: "2026-12-24T03:12:41.037-05:00",
     quote: "if someone asks you an intellectual question, answer with your head. If someone asks you an emotional question, answer with your heart" },
 
