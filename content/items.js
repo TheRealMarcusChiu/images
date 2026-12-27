@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-26T23:31:38.370-05:00",
+    quote: "It's as beautiful as the crucifix" },
+
   { type: "quote", date: "2026-12-26T23:26:24.017-05:00",
     quote: "Someone once told me that eventually, everyone you love will hurt you....intentional or not. Just make sure the people you keep around are worth suffering for" },
 
