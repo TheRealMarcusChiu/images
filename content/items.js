@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-26T21:29:49.231-05:00",
+    quote: "What do you want too be when you grow up? \"Kind\"" },
+
   { type: "youtube", date: "2026-12-26T21:06:36.000-05:00", id: "Y8dzUymjEQg" },
 
   { type: "image", date: "2026-12-25T15:07:52.754-05:00", file: "2026-12-25T15:07:52.754-05:00.png",
