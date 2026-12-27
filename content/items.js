@@ -17,6 +17,15 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-26T23:26:24.017-05:00",
+    quote: "Someone once told me that eventually, everyone you love will hurt you....intentional or not. Just make sure the people you keep around are worth suffering for" },
+
+  { type: "youtube", date: "2026-12-26T23:25:29.372-05:00", id: "2v4CUk3AlP8" },
+
+  { type: "youtube", date: "2026-12-26T23:17:42.999-05:00", id: "KZOVQHkxx3U" },
+
+  { type: "youtube", date: "2026-12-26T21:39:43.367-05:00", id: "X5YO7EMLIsY" },
+
   { type: "quote", date: "2026-12-26T21:29:49.231-05:00",
     quote: "What do you want too be when you grow up? \"Kind\"" },
 
