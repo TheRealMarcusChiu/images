@@ -17,6 +17,8 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "youtube", date: "2026-12-26T21:06:36.000-05:00", id: "Y8dzUymjEQg" },
+
   { type: "image", date: "2026-12-25T15:07:52.754-05:00", file: "2026-12-25T15:07:52.754-05:00.png",
     link: "https://www.youtube.com/watch?v=QRynMvcOq4A" },
 
