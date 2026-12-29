@@ -17,6 +17,15 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "image", date: "2026-12-29T01:38:14.594-05:00", file: "2026-12-29T01:38:14.594-05:00.png",
+    tags: ["bible verse","1 peter","new international version","faith trials","grief trials","gold comparison","jesus christ revealed"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-12-29T01:36:28.369-05:00", file: "2026-12-29T01:36:28.369-05:00.png",
+    tags: ["intellectual belief","tested belief","god is good","god provides","god knows what is best","jesus is sufficient","heaven is real","god loves me","trust god","emotional challenges"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "quote", date: "2026-12-29T01:32:55.505-05:00",
+    quote: "intellectual conviction vs tested conviction" },
+
   { type: "quote", date: "2026-12-29T01:16:25.056-05:00",
     quote: "If God never gives me the relationship I deeply desire, would I still desire God Himself?" },
 
