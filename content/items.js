@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-29T01:16:25.056-05:00",
+    quote: "If God never gives me the relationship I deeply desire, would I still desire God Himself?" },
+
   { type: "video", date: "2026-12-29T00:53:54.862-05:00", file: "2026-12-29T00:53:54.862-05:00.mp4",
     desc: "It's as beautiful as the crucifix", poster: "2026-12-29T00:53:54.862-05:00-poster.jpg", tags: ["man speaking","microphone","bookshelf","coffee mug","glass of water","interview setting","text overlay","glasses","suit jacket","gray t-shirt"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
