@@ -17,6 +17,16 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-29T15:33:23.968-05:00",
+    quote: "Sometimes peace begins when you stop fighting with your own mind" },
+
+  { type: "youtube", date: "2026-12-29T15:27:28.875-05:00", id: "h_2fVy9cw1Y" },
+
+  { type: "quote", date: "2026-12-29T15:24:46.153-05:00",
+    quote: "God is good even when life isn't" },
+
+  { type: "youtube", date: "2026-12-29T15:21:16.358-05:00", id: "0t6unSG7xxg" },
+
   { type: "image", date: "2026-12-29T01:38:14.594-05:00", file: "2026-12-29T01:38:14.594-05:00.png",
     tags: ["bible verse","1 peter","new international version","faith trials","grief trials","gold comparison","jesus christ revealed"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
