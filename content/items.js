@@ -17,6 +17,21 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "video", date: "2026-12-29T00:53:54.862-05:00", file: "2026-12-29T00:53:54.862-05:00.mp4",
+    desc: "It's as beautiful as the crucifix", poster: "2026-12-29T00:53:54.862-05:00-poster.jpg", tags: ["man speaking","microphone","bookshelf","coffee mug","glass of water","interview setting","text overlay","glasses","suit jacket","gray t-shirt"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "image", date: "2026-12-27T00:18:31.824-05:00", file: "2026-12-27T00:18:31.824-05:00.png",
+    tags: ["Bible verse","Romans 8:28","New International Version","Christian scripture","God works for good","faith","biblical reference","religious text","Christianity","scripture verse"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
+  { type: "quote", date: "2026-12-27T00:15:04.417-05:00",
+    quote: "if my wife ever leaves me - i'm going with her" },
+
+  { type: "quote", date: "2026-12-27T00:07:09.102-05:00",
+    quote: "murder is much more reasonable than divorce", author: "Peter Kreeft" },
+
+  { type: "quote", date: "2026-12-26T23:33:01.065-05:00",
+    quote: "God bless you. He has." },
+
   { type: "quote", date: "2026-12-26T23:31:38.370-05:00",
     quote: "It's as beautiful as the crucifix" },
 
