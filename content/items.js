@@ -17,6 +17,12 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "video", date: "2026-12-30T17:16:29.313-05:00", file: "2026-12-30T17:16:29.313-05:00.mp4",
+    poster: "2026-12-30T17:16:29.313-05:00-poster.jpg" },
+
+  { type: "image", date: "2026-12-30T16:41:28.653-05:00", file: "2026-12-30T16:41:28.653-05:00.png",
+    tags: ["biblical text","proverbs of solomon","hezekiah king of judah","glory of god","searching matters","heavens and earth","kings hearts","religious scripture","ancient wisdom","kingdom of judah"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
+
   { type: "quote", date: "2026-12-30T13:22:29.883-05:00",
     quote: "Sin makes life complicated, Godliness makes life simple" },
 
