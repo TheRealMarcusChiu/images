@@ -17,6 +17,9 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2026-12-30T13:22:29.883-05:00",
+    quote: "Sin makes life complicated, Godliness makes life simple" },
+
   { type: "quote", date: "2026-12-29T15:33:23.968-05:00",
     quote: "Sometimes peace begins when you stop fighting with your own mind" },
 
