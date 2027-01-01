@@ -17,8 +17,18 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2027-01-01T01:53:49.350-05:00",
+    quote: "Single as a Pringle" },
+
+  { type: "youtube", date: "2026-12-31T11:17:34.631-05:00", id: "H2zf8seMaD0" },
+
+  { type: "youtube", date: "2026-12-30T19:10:34.004-05:00", id: "obWtl2tUaXU" },
+
+  { type: "image", date: "2026-12-30T19:02:53.504-05:00", file: "2026-12-30T19:02:53.504-05:00.png",
+    desc: "Proverbs 6:9", link: "https://biblehub.com/proverbs/6-9.htm" },
+
   { type: "video", date: "2026-12-30T17:16:29.313-05:00", file: "2026-12-30T17:16:29.313-05:00.mp4",
-    poster: "2026-12-30T17:16:29.313-05:00-poster.jpg" },
+    poster: "2026-12-30T17:16:29.313-05:00-poster.jpg", tags: ["man speaking","microphone","text overlay","christian prayer","new year greeting","wooden wall","string lights","cap","camera","telescope"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
 
   { type: "image", date: "2026-12-30T16:41:28.653-05:00", file: "2026-12-30T16:41:28.653-05:00.png",
     tags: ["biblical text","proverbs of solomon","hezekiah king of judah","glory of god","searching matters","heavens and earth","kings hearts","religious scripture","ancient wisdom","kingdom of judah"], tagProvider: "ollama", tagModel: "qwen3-vl:8b" },
