@@ -17,6 +17,15 @@
      poster filename in content/media/ — video thumbnail or audio cover (optional)
    ────────────────────────────────────────────────────────────────────────── */
 window.GALLERY_ITEMS = [
+  { type: "quote", date: "2027-01-01T15:43:38.259-05:00",
+    quote: "conversation isn't a performance, it's a service" },
+
+  { type: "quote", date: "2027-01-01T15:31:54.581-05:00",
+    quote: "people generally evaluate your intentions before evaluating your abilities" },
+
+  { type: "quote", date: "2027-01-01T15:24:29.902-05:00",
+    quote: "the way you speak changes the way people listens, the way you listen changes the way people speak" },
+
   { type: "quote", date: "2027-01-01T01:53:49.350-05:00",
     quote: "Single as a Pringle" },
 
